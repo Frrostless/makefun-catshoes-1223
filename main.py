@@ -2,15 +2,15 @@
 """The Funniest One-Line Excuse for Being Late Because Your Cat Sat
 on Your Shoes — entry program.
 
-Version 2, meeting cluster: the cat convenes an emergency meeting
-on the shoes, burns 40 load-bearing minutes on public comment,
-then adjourns without releasing the hostage footwear.
+Version 3, last-night-promise cluster: a careless bedtime promise
+to leave together comes due at the door; the tiny briefcase is
+the label beat that makes the cat a coworker, not an obstacle.
 """
 
 LINE = (
-    "Sorry I'm late — my cat called an emergency meeting on my "
-    "shoes, took 40 minutes of public comment, then adjourned "
-    "without letting me leave."
+    "Sorry I'm late: last night I promised my cat we'd leave "
+    "together, so this morning she sat on both shoes and waited "
+    "for me to pack her a tiny briefcase."
 )
 
 
