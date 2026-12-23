@@ -2,15 +2,15 @@
 """The Funniest One-Line Excuse for Being Late Because Your Cat Sat
 on Your Shoes — entry program.
 
-Version 3, last-night-promise cluster: a careless bedtime promise
-to leave together comes due at the door; the tiny briefcase is
-the label beat that makes the cat a coworker, not an obstacle.
+Version 4, champion, stare cluster: the stare extracts an apology
+for an unnamed 2019 crime and the cat still won't say which one —
+the withholding is the mechanism, the year is load-bearing.
 """
 
 LINE = (
-    "Sorry I'm late: last night I promised my cat we'd leave "
-    "together, so this morning she sat on both shoes and waited "
-    "for me to pack her a tiny briefcase."
+    "Sorry I'm late; my cat sat on my shoes and stared at me "
+    "until I apologized for a crime I committed in 2019, and she "
+    "still hasn't told me which one."
 )
 
 
