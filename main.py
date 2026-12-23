@@ -1,21 +1,21 @@
 #!/usr/bin/env python3
-"""Sorry I'm late — my cat sat on both shoes and charged a toll: one treat to lift the left paw, and a signed promise to move her 6 AM wake-up call to 7.
+"""Sorry I'm late — my cat claimed both shoes as her flat, my roommate served a 30-day eviction notice, and she appealed on day 29: tenant's rights.
 
 The Funniest One-Line Excuse for Being Late Because Your Cat Sat
 on Your Shoes — entry program.
 
-Version 6, champion, toll-booth cluster: the cat runs both shoes
-as a toll plaza and the price escalates from one treat for the
-left paw to a signed contract renegotiating her 6 AM wake-up
-call to 7 — the asymmetry between a snack and a treaty is the
-mechanism, and the two clock times carry the tag. One sentence,
-within the 160-character cap.
+Version 7, champion, tenancy-law cluster: the cat treats both
+shoes as a rented flat, the roommate becomes the second person
+on stage serving a 30-day eviction notice, and the appeal filed
+on day 29 turns a delay into a legal standoff — the two numbers
+carry the mechanism and the tag lands on tenant's rights. One
+sentence, within the 160-character cap.
 """
 
 LINE = (
-    "Sorry I'm late — my cat sat on both shoes and charged a "
-    "toll: one treat to lift the left paw, and a signed promise "
-    "to move her 6 AM wake-up call to 7."
+    "Sorry I'm late — my cat claimed both shoes as her flat, my "
+    "roommate served a 30-day eviction notice, and she appealed "
+    "on day 29: tenant's rights."
 )
 
 
