@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
-"""Sorry I'm late; my cat sat on my shoes, freed the left for 3 treats, and kept the right as collateral until I agreed never to vacuum on Sundays again.
+"""Sorry I'm late — my cat sat on both shoes and charged a toll: one treat to lift the left paw, and a signed promise to move her 6 AM wake-up call to 7.
 
 The Funniest One-Line Excuse for Being Late Because Your Cat Sat
 on Your Shoes — entry program.
 
-Version 5, champion, hostage-negotiation cluster: the left shoe is
-ransomed for a specific price while the right stays as collateral
-against a specific concession — the asymmetry is the mechanism, the
-3 treats are load-bearing, and the Sunday-vacuuming ban is the tag.
-One sentence, within the 160-character cap.
+Version 6, champion, toll-booth cluster: the cat runs both shoes
+as a toll plaza and the price escalates from one treat for the
+left paw to a signed contract renegotiating her 6 AM wake-up
+call to 7 — the asymmetry between a snack and a treaty is the
+mechanism, and the two clock times carry the tag. One sentence,
+within the 160-character cap.
 """
 
 LINE = (
-    "Sorry I'm late; my cat sat on my shoes, freed the left for "
-    "3 treats, and kept the right as collateral until I agreed "
-    "never to vacuum on Sundays again."
+    "Sorry I'm late — my cat sat on both shoes and charged a "
+    "toll: one treat to lift the left paw, and a signed promise "
+    "to move her 6 AM wake-up call to 7."
 )
 
 
