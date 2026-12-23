@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
-"""The Funniest One-Line Excuse for Being Late Because Your Cat Sat
+"""Sorry I'm late; my cat sat on my shoes, freed the left for 3 treats, and kept the right as collateral until I agreed never to vacuum on Sundays again.
+
+The Funniest One-Line Excuse for Being Late Because Your Cat Sat
 on Your Shoes — entry program.
 
-Version 4, champion, stare cluster: the stare extracts an apology
-for an unnamed 2019 crime and the cat still won't say which one —
-the withholding is the mechanism, the year is load-bearing.
+Version 5, champion, hostage-negotiation cluster: the left shoe is
+ransomed for a specific price while the right stays as collateral
+against a specific concession — the asymmetry is the mechanism, the
+3 treats are load-bearing, and the Sunday-vacuuming ban is the tag.
+One sentence, within the 160-character cap.
 """
 
 LINE = (
-    "Sorry I'm late; my cat sat on my shoes and stared at me "
-    "until I apologized for a crime I committed in 2019, and she "
-    "still hasn't told me which one."
+    "Sorry I'm late; my cat sat on my shoes, freed the left for "
+    "3 treats, and kept the right as collateral until I agreed "
+    "never to vacuum on Sundays again."
 )
 
 
